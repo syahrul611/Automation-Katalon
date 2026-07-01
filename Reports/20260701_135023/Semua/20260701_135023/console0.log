@@ -1,0 +1,143 @@
+2026-07-01 13:50:28.060 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\useri\.katalon\packages\KSE-10.4.3\configuration\org.eclipse.osgi\133\0\.cp\resources\logback\logback-execution.xml
+2026-07-01 13:50:28.067 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: E:\PENYIMPANAN UTAMA\Belajar QC\Katalon Belajar\COBA1\Include\config\log.properties
+2026-07-01 13:50:28.626 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Semua
+2026-07-01 13:50:28.808 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Syahrul Romadhon
+2026-07-01 13:50:28.810 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = COBA1
+2026-07-01 13:50:28.812 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Syahrul523 - ASUS
+2026-07-01 13:50:28.813 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-07-01 13:50:28.814 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.200
+2026-07-01 13:50:28.816 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.3.0
+2026-07-01 13:50:29.651 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:50:29.651 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login Succes/Login succes
+2026-07-01 13:50:30.177 DEBUG testcase.Login succes                    - 1: openBrowser("")
+2026-07-01 13:50:30.682 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:50:30.692 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+2026-07-01 13:50:30.809 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:50:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:50:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:50:33.179 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b3861ca67bf1aeefbb6fc08007131273
+2026-07-01 13:50:33.180 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:50:33.181 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:50:33.182 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:50:33.194 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:50:33.259 DEBUG testcase.Login succes                    - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:50:37.089 DEBUG testcase.Login succes                    - 3: click(findTestObject("Object Repository/Login/a_Make Appointment"))
+2026-07-01 13:50:38.215 DEBUG testcase.Login succes                    - 4: setText(findTestObject("Object Repository/Login/input username"), "John Doe")
+2026-07-01 13:50:39.157 DEBUG testcase.Login succes                    - 5: setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword")
+2026-07-01 13:50:39.935 DEBUG testcase.Login succes                    - 6: delay(2)
+2026-07-01 13:50:41.981 DEBUG testcase.Login succes                    - 7: click(findTestObject("Object Repository/Login/button_Login"))
+2026-07-01 13:50:43.182 DEBUG testcase.Login succes                    - 8: verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0)
+2026-07-01 13:50:43.212 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-07-01 13:50:43.691 DEBUG testcase.Login succes                    - 9: delay(2)
+2026-07-01 13:50:45.704 DEBUG testcase.Login succes                    - 10: closeBrowser()
+2026-07-01 13:50:45.976 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login Succes/Login succes
+2026-07-01 13:50:45.982 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:50:45.983 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login Failed/Login failed
+2026-07-01 13:50:46.050 DEBUG testcase.Login failed                    - 1: openBrowser("")
+2026-07-01 13:50:46.054 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:50:46.057 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+2026-07-01 13:50:46.060 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:50:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:50:47 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:50:47.136 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5ff38355c19f010121c1e2ede6ebc5ae
+2026-07-01 13:50:47.137 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:50:47.137 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:50:47.139 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:50:47.140 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:50:47.171 DEBUG testcase.Login failed                    - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:50:51.841 DEBUG testcase.Login failed                    - 3: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:50:52.797 DEBUG testcase.Login failed                    - 4: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"))
+2026-07-01 13:50:53.192 DEBUG testcase.Login failed                    - 5: setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"), "jon")
+2026-07-01 13:50:53.942 DEBUG testcase.Login failed                    - 6: setEncryptedText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password"), "tzH6RvlfSTg=")
+2026-07-01 13:50:54.402 DEBUG testcase.Login failed                    - 7: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:50:55.463 DEBUG testcase.Login failed                    - 8: delay(2)
+2026-07-01 13:50:57.485 DEBUG testcase.Login failed                    - 9: closeBrowser()
+2026-07-01 13:50:57.727 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login Failed/Login failed
+2026-07-01 13:50:57.732 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:50:57.732 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Book Appointment/Appointment
+2026-07-01 13:50:57.803 DEBUG testcase.Appointment                     - 1: openBrowser("")
+2026-07-01 13:50:57.808 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:50:57.808 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+2026-07-01 13:50:57.808 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:50:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:50:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:50:58.886 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5befd6f70bb9234b90965df2aefd413b
+2026-07-01 13:50:58.887 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:50:58.888 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:50:58.889 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:50:58.890 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:50:58.915 DEBUG testcase.Appointment                     - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:51:01.394 DEBUG testcase.Appointment                     - 3: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:51:04.458 DEBUG testcase.Appointment                     - 4: setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"), "John Doe")
+2026-07-01 13:51:05.317 DEBUG testcase.Appointment                     - 5: setEncryptedText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password"), "g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM")
+2026-07-01 13:51:05.761 DEBUG testcase.Appointment                     - 6: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:51:06.871 DEBUG testcase.Appointment                     - 7: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission"))
+2026-07-01 13:51:07.494 DEBUG testcase.Appointment                     - 8: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid"))
+2026-07-01 13:51:07.869 DEBUG testcase.Appointment                     - 9: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual"))
+2026-07-01 13:51:08.249 DEBUG testcase.Appointment                     - 10: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/td_10"))
+2026-07-01 13:51:08.846 DEBUG testcase.Appointment                     - 11: setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), "Coba")
+2026-07-01 13:51:09.760 DEBUG testcase.Appointment                     - 12: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment"))
+2026-07-01 13:51:10.719 DEBUG testcase.Appointment                     - 13: closeBrowser()
+2026-07-01 13:51:10.965 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Book Appointment/Appointment
+2026-07-01 13:51:10.968 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:51:10.968 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/History/History
+2026-07-01 13:51:11.046 DEBUG testcase.History                         - 1: openBrowser("")
+2026-07-01 13:51:11.055 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:51:11.055 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+2026-07-01 13:51:11.057 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:51:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:51:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:51:12.083 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6adfc9870193f44ddec1af52709ee8c2
+2026-07-01 13:51:12.084 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:51:12.084 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:51:12.085 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:51:12.085 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:51:12.107 DEBUG testcase.History                         - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:51:16.321 DEBUG testcase.History                         - 3: click(findTestObject("Object Repository/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:51:17.242 DEBUG testcase.History                         - 4: setText(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Username_txt-username"), "John Doe")
+2026-07-01 13:51:17.990 DEBUG testcase.History                         - 5: setEncryptedText(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Password_txt-password"), "g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM")
+2026-07-01 13:51:18.435 DEBUG testcase.History                         - 6: click(findTestObject("Object Repository/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:51:19.480 DEBUG testcase.History                         - 7: click(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Apply for hospital readmission_chk_ho_9218d5"))
+2026-07-01 13:51:20.111 DEBUG testcase.History                         - 8: click(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Medicaid_radio_program_medicaid"))
+2026-07-01 13:51:20.475 DEBUG testcase.History                         - 9: click(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Visit Date (Required)_txt_visit_date"))
+2026-07-01 13:51:20.874 DEBUG testcase.History                         - 10: click(findTestObject("Object Repository/Page_CURA Healthcare Service/td_15"))
+2026-07-01 13:51:21.489 DEBUG testcase.History                         - 11: setText(findTestObject("Object Repository/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), "Hadir")
+2026-07-01 13:51:22.417 DEBUG testcase.History                         - 12: click(findTestObject("Object Repository/Page_CURA Healthcare Service/button_Book Appointment"))
+2026-07-01 13:51:23.112 DEBUG testcase.History                         - 13: click(findTestObject("Object Repository/Page_CURA Healthcare Service/section_Appointment Confirmation           _5b3155"))
+2026-07-01 13:51:23.724 DEBUG testcase.History                         - 14: closeBrowser()
+2026-07-01 13:51:23.972 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/History/History
+2026-07-01 13:51:23.977 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:51:23.977 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Logout/Logout
+2026-07-01 13:51:24.040 DEBUG testcase.Logout                          - 1: openBrowser("")
+2026-07-01 13:51:24.043 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:51:24.046 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+2026-07-01 13:51:24.046 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:51:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:51:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:51:25.107 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 78eee847682ea2096d3752127bf9d076
+2026-07-01 13:51:25.108 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:51:25.108 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:51:25.109 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:51:25.110 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:51:25.134 DEBUG testcase.Logout                          - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:51:29.491 DEBUG testcase.Logout                          - 3: click(findTestObject("Object Repository/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:51:30.359 DEBUG testcase.Logout                          - 4: setText(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Username_txt-username"), "John Doe")
+2026-07-01 13:51:31.214 DEBUG testcase.Logout                          - 5: setEncryptedText(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Password_txt-password"), "g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM")
+2026-07-01 13:51:31.683 DEBUG testcase.Logout                          - 6: click(findTestObject("Object Repository/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:51:32.722 DEBUG testcase.Logout                          - 7: click(findTestObject("Object Repository/Page_CURA Healthcare Service/i_CURA Healthcare_fa fa-bars"))
+2026-07-01 13:51:33.329 DEBUG testcase.Logout                          - 8: click(findTestObject("Object Repository/Page_CURA Healthcare Service/a_Logout"))
+2026-07-01 13:51:34.356 DEBUG testcase.Logout                          - 9: closeBrowser()
+2026-07-01 13:51:34.668 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Logout/Logout
+2026-07-01 13:51:34.714 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-07-01 13:51:34.714 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Semua
+2026-07-01 13:51:34.714 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

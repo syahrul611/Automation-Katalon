@@ -1,0 +1,67 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Semua,Chrome 149.0.7827.201,,,01-07-2026 13:50:28,01-07-2026 13:51:34,1m - 5.983s,PASSED
+,,,,,,,
+Test Cases/Login Succes/Login succes,Chrome 149.0.7827.201,,,01-07-2026 13:50:29,01-07-2026 13:50:45,16.325s,PASSED
+"openBrowser("""")",Chrome 149.0.7827.201,,,01-07-2026 13:50:30,01-07-2026 13:50:33,3.082s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 149.0.7827.201,,,01-07-2026 13:50:33,01-07-2026 13:50:37,3.829s,PASSED
+"click(findTestObject(""Object Repository/Login/a_Make Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:50:37,01-07-2026 13:50:38,1.126s,PASSED
+"setText(findTestObject(""Object Repository/Login/input username""), ""John Doe"")",Chrome 149.0.7827.201,,,01-07-2026 13:50:38,01-07-2026 13:50:39,0.942s,PASSED
+"setText(findTestObject(""Object Repository/Login/input password""), ""ThisIsNotAPassword"")",Chrome 149.0.7827.201,,,01-07-2026 13:50:39,01-07-2026 13:50:39,0.778s,PASSED
+delay(2),Chrome 149.0.7827.201,,,01-07-2026 13:50:39,01-07-2026 13:50:41,2.045s,PASSED
+"click(findTestObject(""Object Repository/Login/button_Login""))",Chrome 149.0.7827.201,,,01-07-2026 13:50:41,01-07-2026 13:50:43,1.200s,PASSED
+"verifyElementPresent(findTestObject(""Login/h2_Make Appointment""), 0)",Chrome 149.0.7827.201,,,01-07-2026 13:50:43,01-07-2026 13:50:43,0.508s,PASSED
+delay(2),Chrome 149.0.7827.201,,,01-07-2026 13:50:43,01-07-2026 13:50:45,2.012s,PASSED
+closeBrowser(),Chrome 149.0.7827.201,,,01-07-2026 13:50:45,01-07-2026 13:50:45,0.271s,PASSED
+,,,,,,,
+Test Cases/Login Failed/Login failed,Chrome 149.0.7827.201,,,01-07-2026 13:50:45,01-07-2026 13:50:57,11.744s,PASSED
+"openBrowser("""")",Chrome 149.0.7827.201,,,01-07-2026 13:50:46,01-07-2026 13:50:47,1.122s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 149.0.7827.201,,,01-07-2026 13:50:47,01-07-2026 13:50:51,4.669s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:50:51,01-07-2026 13:50:52,0.955s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username""))",Chrome 149.0.7827.201,,,01-07-2026 13:50:52,01-07-2026 13:50:53,0.395s,PASSED
+"setText(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username""), ""jon"")",Chrome 149.0.7827.201,,,01-07-2026 13:50:53,01-07-2026 13:50:53,0.750s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password""), ""tzH6RvlfSTg="")",Chrome 149.0.7827.201,,,01-07-2026 13:50:53,01-07-2026 13:50:54,0.460s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/button_Login""))",Chrome 149.0.7827.201,,,01-07-2026 13:50:54,01-07-2026 13:50:55,1.060s,PASSED
+delay(2),Chrome 149.0.7827.201,,,01-07-2026 13:50:55,01-07-2026 13:50:57,2.022s,PASSED
+closeBrowser(),Chrome 149.0.7827.201,,,01-07-2026 13:50:57,01-07-2026 13:50:57,0.241s,PASSED
+,,,,,,,
+Test Cases/Book Appointment/Appointment,Chrome 149.0.7827.201,,,01-07-2026 13:50:57,01-07-2026 13:51:10,13.233s,PASSED
+"openBrowser("""")",Chrome 149.0.7827.201,,,01-07-2026 13:50:57,01-07-2026 13:50:58,1.112s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 149.0.7827.201,,,01-07-2026 13:50:58,01-07-2026 13:51:01,2.477s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:01,01-07-2026 13:51:04,3.063s,PASSED
+"setText(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username""), ""John Doe"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:04,01-07-2026 13:51:05,0.857s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password""), ""g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:05,01-07-2026 13:51:05,0.442s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/button_Login""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:05,01-07-2026 13:51:06,1.108s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:06,01-07-2026 13:51:07,0.623s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:07,01-07-2026 13:51:07,0.374s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:07,01-07-2026 13:51:08,0.380s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/td_10""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:08,01-07-2026 13:51:08,0.597s,PASSED
+"setText(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment""), ""Coba"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:08,01-07-2026 13:51:09,0.914s,PASSED
+"click(findTestObject(""Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:09,01-07-2026 13:51:10,0.958s,PASSED
+closeBrowser(),Chrome 149.0.7827.201,,,01-07-2026 13:51:10,01-07-2026 13:51:10,0.243s,PASSED
+,,,,,,,
+Test Cases/History/History,Chrome 149.0.7827.201,,,01-07-2026 13:51:10,01-07-2026 13:51:23,13.005s,PASSED
+"openBrowser("""")",Chrome 149.0.7827.201,,,01-07-2026 13:51:11,01-07-2026 13:51:12,1.062s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:12,01-07-2026 13:51:16,4.214s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/a_Make Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:16,01-07-2026 13:51:17,0.918s,PASSED
+"setText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Username_txt-username""), ""John Doe"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:17,01-07-2026 13:51:17,0.747s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Password_txt-password""), ""g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:17,01-07-2026 13:51:18,0.443s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/button_Login""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:18,01-07-2026 13:51:19,1.046s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Apply for hospital readmission_chk_ho_9218d5""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:19,01-07-2026 13:51:20,0.631s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Medicaid_radio_program_medicaid""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:20,01-07-2026 13:51:20,0.364s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Visit Date (Required)_txt_visit_date""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:20,01-07-2026 13:51:20,0.399s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/td_15""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:20,01-07-2026 13:51:21,0.614s,PASSED
+"setText(findTestObject(""Object Repository/Page_CURA Healthcare Service/textarea_Comment_txt_comment""), ""Hadir"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:21,01-07-2026 13:51:22,0.927s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/button_Book Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:22,01-07-2026 13:51:23,0.695s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/section_Appointment Confirmation           _5b3155""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:23,01-07-2026 13:51:23,0.612s,PASSED
+closeBrowser(),Chrome 149.0.7827.201,,,01-07-2026 13:51:23,01-07-2026 13:51:23,0.247s,PASSED
+,,,,,,,
+Test Cases/Logout/Logout,Chrome 149.0.7827.201,,,01-07-2026 13:51:23,01-07-2026 13:51:34,10.692s,PASSED
+"openBrowser("""")",Chrome 149.0.7827.201,,,01-07-2026 13:51:24,01-07-2026 13:51:25,1.095s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:25,01-07-2026 13:51:29,4.357s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/a_Make Appointment""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:29,01-07-2026 13:51:30,0.867s,PASSED
+"setText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Username_txt-username""), ""John Doe"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:30,01-07-2026 13:51:31,0.855s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Password_txt-password""), ""g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM"")",Chrome 149.0.7827.201,,,01-07-2026 13:51:31,01-07-2026 13:51:31,0.468s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/button_Login""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:31,01-07-2026 13:51:32,1.040s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/i_CURA Healthcare_fa fa-bars""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:32,01-07-2026 13:51:33,0.606s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/a_Logout""))",Chrome 149.0.7827.201,,,01-07-2026 13:51:33,01-07-2026 13:51:34,1.026s,PASSED
+closeBrowser(),Chrome 149.0.7827.201,,,01-07-2026 13:51:34,01-07-2026 13:51:34,0.312s,PASSED

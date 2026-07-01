@@ -1,0 +1,212 @@
+2026-07-01 13:19:21.413 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\useri\.katalon\packages\KSE-10.4.3\configuration\org.eclipse.osgi\133\0\.cp\resources\logback\logback-execution.xml
+2026-07-01 13:19:21.418 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: E:\PENYIMPANAN UTAMA\Belajar QC\Katalon Belajar\COBA1\Include\config\log.properties
+2026-07-01 13:19:21.986 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Semua
+2026-07-01 13:19:22.188 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Syahrul Romadhon
+2026-07-01 13:19:22.191 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = COBA1
+2026-07-01 13:19:22.193 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Syahrul523 - ASUS
+2026-07-01 13:19:22.194 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-07-01 13:19:22.196 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.200
+2026-07-01 13:19:22.198 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.3.0
+2026-07-01 13:19:23.132 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:19:23.132 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login Succes/Login succes
+2026-07-01 13:19:23.720 DEBUG testcase.Login succes                    - 1: openBrowser("")
+2026-07-01 13:19:24.192 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:19:24.307 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:19:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:19:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:19:26.721 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 08fd3121eb62ae2908d8e1b1b5a5424e
+2026-07-01 13:19:26.723 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:19:26.723 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:19:26.725 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:19:26.738 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:19:26.811 DEBUG testcase.Login succes                    - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:19:30.386 DEBUG testcase.Login succes                    - 3: click(findTestObject("Object Repository/Login/a_Make Appointment"))
+2026-07-01 13:19:31.556 DEBUG testcase.Login succes                    - 4: setText(findTestObject("Object Repository/Login/input username"), "John Doe")
+2026-07-01 13:19:32.382 DEBUG testcase.Login succes                    - 5: setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword")
+2026-07-01 13:19:33.198 DEBUG testcase.Login succes                    - 6: delay(2)
+2026-07-01 13:19:35.250 DEBUG testcase.Login succes                    - 7: click(findTestObject("Object Repository/Login/button_Login"))
+2026-07-01 13:19:36.334 DEBUG testcase.Login succes                    - 8: verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0)
+2026-07-01 13:19:36.365 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-07-01 13:19:36.869 DEBUG testcase.Login succes                    - 9: delay(2)
+2026-07-01 13:19:38.892 DEBUG testcase.Login succes                    - 10: closeBrowser()
+2026-07-01 13:19:39.182 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login Succes/Login succes
+2026-07-01 13:19:39.199 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:19:39.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login Failed/Login failed
+2026-07-01 13:19:39.298 DEBUG testcase.Login failed                    - 1: openBrowser("")
+2026-07-01 13:19:39.305 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:19:39.307 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:19:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:19:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:19:40.325 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7e4a7b68bdb13835ea62b33dc030dcd6
+2026-07-01 13:19:40.327 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:19:40.327 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:19:40.328 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:19:40.329 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:19:40.361 DEBUG testcase.Login failed                    - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:19:44.793 DEBUG testcase.Login failed                    - 3: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:19:45.741 DEBUG testcase.Login failed                    - 4: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"))
+2026-07-01 13:19:46.143 DEBUG testcase.Login failed                    - 5: setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"), "jon")
+2026-07-01 13:19:46.876 DEBUG testcase.Login failed                    - 6: setEncryptedText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password"), "tzH6RvlfSTg=")
+2026-07-01 13:19:47.337 DEBUG testcase.Login failed                    - 7: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:19:47.783 DEBUG testcase.Login failed                    - 8: delay(2)
+2026-07-01 13:19:49.794 DEBUG testcase.Login failed                    - 9: closeBrowser()
+2026-07-01 13:19:50.064 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login Failed/Login failed
+2026-07-01 13:19:50.067 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:19:50.067 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Book Appointment/Appointment
+2026-07-01 13:19:50.134 DEBUG testcase.Appointment                     - 1: openBrowser("")
+2026-07-01 13:19:50.140 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:19:50.142 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:19:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:19:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:19:51.259 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 775a008ec825d82282739ace94494add
+2026-07-01 13:19:51.261 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:19:51.262 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:19:51.263 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:19:51.264 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:19:51.292 DEBUG testcase.Appointment                     - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:19:55.849 DEBUG testcase.Appointment                     - 3: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:19:56.743 DEBUG testcase.Appointment                     - 4: setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"), "John Doe")
+2026-07-01 13:19:57.624 DEBUG testcase.Appointment                     - 5: setEncryptedText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password"), "g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM")
+2026-07-01 13:19:58.118 DEBUG testcase.Appointment                     - 6: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:19:59.201 DEBUG testcase.Appointment                     - 7: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission"))
+2026-07-01 13:19:59.845 DEBUG testcase.Appointment                     - 8: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid"))
+2026-07-01 13:20:00.213 DEBUG testcase.Appointment                     - 9: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual"))
+2026-07-01 13:20:00.584 DEBUG testcase.Appointment                     - 10: click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/td_10"))
+2026-07-01 13:20:10.829 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/Login/Page_CURA Healthcare Service/td_10' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Login/Page_CURA Healthcare Service/td_10'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Appointment.run(Appointment:39)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1782886756701.run(TempTestSuite1782886756701.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' located by 'By.xpath: (.//*[normalize-space(text()) and normalize-space(.)='Sa'])[1]/following::td[13]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Script1782876366959.run(Script1782876366959.groovy:39)
+	... 15 more
+)
+2026-07-01 13:20:10.833 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Book Appointment/Appointment FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Login/Page_CURA Healthcare Service/td_10'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Appointment.run(Appointment:39)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1782886756701.run(TempTestSuite1782886756701.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' located by 'By.xpath: (.//*[normalize-space(text()) and normalize-space(.)='Sa'])[1]/following::td[13]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 21 more
+
+2026-07-01 13:20:10.840 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Book Appointment/Appointment
+2026-07-01 13:20:10.847 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-07-01 13:20:10.847 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/History/History
+2026-07-01 13:20:10.947 DEBUG testcase.History                         - 1: openBrowser("")
+2026-07-01 13:20:10.953 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-07-01 13:20:11.204 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-07-01 13:20:11.206 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Jul 01, 2026 1:20:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jul 01, 2026 1:20:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.201. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-07-01 13:20:12.250 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1a289248c920443c19cb52461686df98
+2026-07-01 13:20:12.252 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 149.0.7827.201
+2026-07-01 13:20:12.252 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-07-01 13:20:12.253 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-07-01 13:20:12.254 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-07-01 13:20:12.283 DEBUG testcase.History                         - 2: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2026-07-01 13:20:16.763 DEBUG testcase.History                         - 3: click(findTestObject("Object Repository/Page_CURA Healthcare Service/a_Make Appointment"))
+2026-07-01 13:20:17.649 DEBUG testcase.History                         - 4: setText(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Username_txt-username"), "John Doe")
+2026-07-01 13:20:18.504 DEBUG testcase.History                         - 5: setEncryptedText(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Password_txt-password"), "g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM")
+2026-07-01 13:20:18.936 DEBUG testcase.History                         - 6: click(findTestObject("Object Repository/Page_CURA Healthcare Service/button_Login"))
+2026-07-01 13:20:19.984 DEBUG testcase.History                         - 7: click(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Apply for hospital readmission_chk_ho_9218d5"))
+2026-07-01 13:20:20.582 DEBUG testcase.History                         - 8: click(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Medicaid_radio_program_medicaid"))
+2026-07-01 13:20:20.941 DEBUG testcase.History                         - 9: click(findTestObject("Object Repository/Page_CURA Healthcare Service/input_Visit Date (Required)_txt_visit_date"))
+2026-07-01 13:20:21.331 DEBUG testcase.History                         - 10: click(findTestObject("Object Repository/Page_CURA Healthcare Service/td_15"))
+2026-07-01 13:20:21.936 DEBUG testcase.History                         - 11: setText(findTestObject("Object Repository/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), "Hadir")
+2026-07-01 13:20:22.843 DEBUG testcase.History                         - 12: click(findTestObject("Object Repository/Page_CURA Healthcare Service/button_Book Appointment"))
+2026-07-01 13:20:23.237 DEBUG testcase.History                         - 13: click(findTestObject("Object Repository/Page_CURA Healthcare Service/section_Appointment Confirmation           _5b3155"))
