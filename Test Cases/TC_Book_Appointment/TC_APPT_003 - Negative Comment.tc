@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_APPT_003 - Negative Comment</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>556fd336-0c31-4b77-8a58-85b248985223</testCaseGuid>
+</TestCaseEntity>

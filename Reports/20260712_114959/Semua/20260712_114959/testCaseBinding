@@ -1,0 +1,8 @@
+{"testCaseName":"Test Cases/TC_Login/TC_LOGIN_001 - Login Positive","testCaseId":"Test Cases/TC_Login/TC_LOGIN_001 - Login Positive","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_Login/TC_LOGIN_002 - Negative Username","testCaseId":"Test Cases/TC_Login/TC_LOGIN_002 - Negative Username","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_Login/TC_LOGIN_003 - Negative Password","testCaseId":"Test Cases/TC_Login/TC_LOGIN_003 - Negative Password","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive","testCaseId":"Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_Book_Appointment/TC_APPT_002 - Negative Date","testCaseId":"Test Cases/TC_Book_Appointment/TC_APPT_002 - Negative Date","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_Book_Appointment/TC_APPT_003 - Negative Comment","testCaseId":"Test Cases/TC_Book_Appointment/TC_APPT_003 - Negative Comment","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_History/TC_HISTORY_001 - View Appointment History","testCaseId":"Test Cases/TC_History/TC_HISTORY_001 - View Appointment History","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC_Logout/TC_LOGOUT_001","testCaseId":"Test Cases/TC_Logout/TC_LOGOUT_001","iterationVariableName":""}

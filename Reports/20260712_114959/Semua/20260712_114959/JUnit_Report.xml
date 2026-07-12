@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Semua" time="108.267" tests="8" failures="0" errors="0">
+   <testsuite name="Semua" tests="8" failures="0" errors="0" time="108.267" skipped="0" timestamp="2026-07-12T04:50:04.998Z" hostname="Syahrul523 - ASUS.mshome.net" id="Test Suites/Semua">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="E:\\PENYIMPANAN UTAMA\\Belajar QC\\Katalon Belajar\\Automation-Katalon\\Reports\\20260712_114959\\Semua\\20260712_114959"/>
+         <property name="logFiles" value="E:\\PENYIMPANAN UTAMA\\Belajar QC\\Katalon Belajar\\Automation-Katalon\\Reports\\20260712_114959\\Semua\\20260712_114959\\console0.log, E:\\PENYIMPANAN UTAMA\\Belajar QC\\Katalon Belajar\\Automation-Katalon\\Reports\\20260712_114959\\Semua\\20260712_114959\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="Syahrul523 - ASUS.mshome.net"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.4.3.0"/>
+         <property name="browser" value="Chrome 150.0.7871.101"/>
+         <property name="userFullName" value="Syahrul Romadhon"/>
+         <property name="hostAddress" value="172.24.128.1"/>
+         <property name="sessionId" value="2d60a9bdd0dd20e312deb3a90d86da12"/>
+         <property name="projectName" value="Automation-Katalon"/>
+         <property name="seleniumVersion" value="4.34.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/TC_Login/TC_LOGIN_001 - Login Positive" time="11.769" classname="Test Cases/TC_Login/TC_LOGIN_001 - Login Positive" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:50:05 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_001 - Login Positive: Test Cases/TC_Login/TC_LOGIN_001 - Login Positive
+
+12-07-2026T11:50:06 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:50:07 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:50:07 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:50:07 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:50:09 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:50:09 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:13 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:13 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/a_Make Appointment")): Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:14 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:14 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:50:15 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:50:15 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:50:16 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:50:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/button_Login")): Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:50:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:50:17 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0): Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:50:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+12-07-2026T11:50:17 - [MESSAGE][PASSED] - Object 'Object Repository/Login/h2_Make Appointment' is present]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Login/TC_LOGIN_002 - Negative Username" time="10.458" classname="Test Cases/TC_Login/TC_LOGIN_002 - Negative Username" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:50:17 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_002 - Negative Username: Test Cases/TC_Login/TC_LOGIN_002 - Negative Username
+
+12-07-2026T11:50:17 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:50:17 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+12-07-2026T11:50:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:50:18 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:50:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:50:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:50:19 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:23 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:23 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"), "WrongUser"): Text 'WrongUser' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username'
+
+12-07-2026T11:50:25 - [MESSAGE][PASSED] - Text 'WrongUser' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username'
+
+12-07-2026T11:50:25 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password"), "g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM"): Text ****** has been set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password'
+
+12-07-2026T11:50:25 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password'
+
+12-07-2026T11:50:25 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Login")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Login' is clicked on
+
+12-07-2026T11:50:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Login' is clicked on
+
+12-07-2026T11:50:26 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+12-07-2026T11:50:27 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+12-07-2026T11:50:27 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+12-07-2026T11:50:28 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Login/TC_LOGIN_003 - Negative Password" time="10.308" classname="Test Cases/TC_Login/TC_LOGIN_003 - Negative Password" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:50:28 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_003 - Negative Password: Test Cases/TC_Login/TC_LOGIN_003 - Negative Password
+
+12-07-2026T11:50:28 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:50:28 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:50:28 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:50:28 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:50:29 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:50:29 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:33 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:33 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:34 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username'
+
+12-07-2026T11:50:35 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Username_txt-username'
+
+12-07-2026T11:50:35 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password"), "RyzK/uu8Q1+7/zuOsKmZ+g=="): Text ****** has been set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password'
+
+12-07-2026T11:50:36 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/Page_CURA Healthcare Service/input_Password_txt-password'
+
+12-07-2026T11:50:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Login")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Login' is clicked on
+
+12-07-2026T11:50:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Login' is clicked on
+
+12-07-2026T11:50:37 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+12-07-2026T11:50:38 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+12-07-2026T11:50:38 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+12-07-2026T11:50:38 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive" time="14.313" classname="Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:50:38 - [TEST_CASE][PASSED] - Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive: Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive
+
+12-07-2026T11:50:38 - [TEST_STEP][PASSED] - callTestCase(findTestCase("TC_Login/TC_LOGIN_001 - Login Positive"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:50:38 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_001 - Login Positive: Test Cases/TC_Login/TC_LOGIN_001 - Login Positive
+
+12-07-2026T11:50:38 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:50:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:50:38 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:50:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:50:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:50:39 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:44 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:44 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/a_Make Appointment")): Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:45 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:50:45 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:50:45 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:50:46 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:50:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/button_Login")): Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:50:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:50:47 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0): Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:50:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+12-07-2026T11:50:48 - [MESSAGE][PASSED] - Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:50:48 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:50:48 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107"), "Tokyo CURA Healthcare Center", true): All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:50:49 - [MESSAGE][PASSED] - All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:50:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:50:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:50:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:50:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:50:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual' is clicked on
+
+12-07-2026T11:50:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual' is clicked on
+
+12-07-2026T11:50:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/td_10")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' is clicked on
+
+12-07-2026T11:50:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' is clicked on
+
+12-07-2026T11:50:50 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), "Routine health check"): Text 'Routine health check' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:50:51 - [MESSAGE][PASSED] - Text 'Routine health check' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:50:51 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:50:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Book_Appointment/TC_APPT_002 - Negative Date" time="13.516" classname="Test Cases/TC_Book_Appointment/TC_APPT_002 - Negative Date" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:50:52 - [TEST_CASE][PASSED] - Test Cases/TC_Book_Appointment/TC_APPT_002 - Negative Date: Test Cases/TC_Book_Appointment/TC_APPT_002 - Negative Date
+
+12-07-2026T11:50:52 - [TEST_STEP][PASSED] - callTestCase(findTestCase("TC_Login/TC_LOGIN_001 - Login Positive"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:50:53 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_001 - Login Positive: Test Cases/TC_Login/TC_LOGIN_001 - Login Positive
+
+12-07-2026T11:50:53 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:50:53 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+12-07-2026T11:50:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:50:53 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:50:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:50:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:50:54 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:58 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:50:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/a_Make Appointment")): Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:50:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:00 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:00 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:00 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:00 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/button_Login")): Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:01 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0): Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+12-07-2026T11:51:02 - [MESSAGE][PASSED] - Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:02 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:02 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107"), "Tokyo CURA Healthcare Center", true): All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:51:03 - [MESSAGE][PASSED] - All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:51:03 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:51:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:51:03 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:51:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:51:03 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), "Routine health check"): Text 'Routine health check' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:51:04 - [MESSAGE][PASSED] - Text 'Routine health check' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:51:04 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:51:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:51:05 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+12-07-2026T11:51:06 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+12-07-2026T11:51:06 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+12-07-2026T11:51:06 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Book_Appointment/TC_APPT_003 - Negative Comment" time="16.307" classname="Test Cases/TC_Book_Appointment/TC_APPT_003 - Negative Comment" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:51:06 - [TEST_CASE][PASSED] - Test Cases/TC_Book_Appointment/TC_APPT_003 - Negative Comment: Test Cases/TC_Book_Appointment/TC_APPT_003 - Negative Comment
+
+12-07-2026T11:51:06 - [TEST_STEP][PASSED] - callTestCase(findTestCase("TC_Login/TC_LOGIN_001 - Login Positive"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:06 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_001 - Login Positive: Test Cases/TC_Login/TC_LOGIN_001 - Login Positive
+
+12-07-2026T11:51:06 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:51:06 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:51:06 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:51:06 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:51:07 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:51:07 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:51:12 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:51:12 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/a_Make Appointment")): Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:51:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:51:12 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:13 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:13 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:14 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:14 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/button_Login")): Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:15 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0): Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:15 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+12-07-2026T11:51:16 - [MESSAGE][PASSED] - Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:16 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:16 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107"), "Tokyo CURA Healthcare Center", true): All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:51:16 - [MESSAGE][PASSED] - All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:51:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:51:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:51:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:51:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:51:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual' is clicked on
+
+12-07-2026T11:51:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual' is clicked on
+
+12-07-2026T11:51:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/td_10")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' is clicked on
+
+12-07-2026T11:51:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' is clicked on
+
+12-07-2026T11:51:18 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), ""): Text '' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:51:19 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:51:19 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:51:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:51:20 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+12-07-2026T11:51:22 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+12-07-2026T11:51:22 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+12-07-2026T11:51:22 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_History/TC_HISTORY_001 - View Appointment History" time="17.98" classname="Test Cases/TC_History/TC_HISTORY_001 - View Appointment History" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:51:22 - [TEST_CASE][PASSED] - Test Cases/TC_History/TC_HISTORY_001 - View Appointment History: Test Cases/TC_History/TC_HISTORY_001 - View Appointment History
+
+12-07-2026T11:51:22 - [TEST_STEP][PASSED] - callTestCase(findTestCase("TC_Book_Appointment/TC_APPT_001 - Positive"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive' successfully
+
+12-07-2026T11:51:22 - [TEST_CASE][PASSED] - Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive: Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive
+
+12-07-2026T11:51:22 - [TEST_STEP][PASSED] - callTestCase(findTestCase("TC_Login/TC_LOGIN_001 - Login Positive"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:22 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_001 - Login Positive: Test Cases/TC_Login/TC_LOGIN_001 - Login Positive
+
+12-07-2026T11:51:22 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:51:22 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:51:22 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:51:22 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:51:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:51:23 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:51:28 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:51:28 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/a_Make Appointment")): Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:51:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:51:28 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:29 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:29 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:30 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:30 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/button_Login")): Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:31 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0): Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+12-07-2026T11:51:31 - [MESSAGE][PASSED] - Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:31 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:31 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107"), "Tokyo CURA Healthcare Center", true): All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:51:32 - [MESSAGE][PASSED] - All options with value 'Tokyo CURA Healthcare Center' are selected in object 'Object Repository/Baru/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107'  using regular expression
+
+12-07-2026T11:51:32 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:51:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Apply for hospital readmission' is clicked on
+
+12-07-2026T11:51:33 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:51:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/label_Medicaid' is clicked on
+
+12-07-2026T11:51:33 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual' is clicked on
+
+12-07-2026T11:51:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/Input_Date_Manual' is clicked on
+
+12-07-2026T11:51:33 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/td_10")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' is clicked on
+
+12-07-2026T11:51:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/td_10' is clicked on
+
+12-07-2026T11:51:34 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment"), "Routine health check"): Text 'Routine health check' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:51:35 - [MESSAGE][PASSED] - Text 'Routine health check' is set on object 'Object Repository/Login/Page_CURA Healthcare Service/textarea_Comment_txt_comment'
+
+12-07-2026T11:51:35 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment")): Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:51:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/Page_CURA Healthcare Service/button_Book Appointment' is clicked on
+
+12-07-2026T11:51:36 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/TC_Book_Appointment/TC_APPT_001 - Positive' successfully
+
+12-07-2026T11:51:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/a_CURA Healthcare_menu-toggle")): Object: 'Object Repository/Baru/Page_CURA Healthcare Service/a_CURA Healthcare_menu-toggle' is clicked on
+
+12-07-2026T11:51:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Baru/Page_CURA Healthcare Service/a_CURA Healthcare_menu-toggle' is clicked on
+
+12-07-2026T11:51:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/a_History")): Object: 'Object Repository/Baru/Page_CURA Healthcare Service/a_History' is clicked on
+
+12-07-2026T11:51:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Baru/Page_CURA Healthcare Service/a_History' is clicked on
+
+12-07-2026T11:51:37 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Baru/Page_CURA Healthcare Service/div_Facility                               _86869a")): Object: 'Object Repository/Baru/Page_CURA Healthcare Service/div_Facility                               _86869a' is clicked on
+
+12-07-2026T11:51:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Baru/Page_CURA Healthcare Service/div_Facility                               _86869a' is clicked on
+
+12-07-2026T11:51:38 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+12-07-2026T11:51:40 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+12-07-2026T11:51:40 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+12-07-2026T11:51:40 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Logout/TC_LOGOUT_001" time="12.607" classname="Test Cases/TC_Logout/TC_LOGOUT_001" status="PASSED">
+         <system-out><![CDATA[12-07-2026T11:51:40 - [TEST_CASE][PASSED] - Test Cases/TC_Logout/TC_LOGOUT_001: Test Cases/TC_Logout/TC_LOGOUT_001
+
+12-07-2026T11:51:40 - [TEST_STEP][PASSED] - callTestCase(findTestCase("TC_Login/TC_LOGIN_001 - Login Positive"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:40 - [TEST_CASE][PASSED] - Test Cases/TC_Login/TC_LOGIN_001 - Login Positive: Test Cases/TC_Login/TC_LOGIN_001 - Login Positive
+
+12-07-2026T11:51:40 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+12-07-2026T11:51:40 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+12-07-2026T11:51:40 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+12-07-2026T11:51:40 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+12-07-2026T11:51:41 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+12-07-2026T11:51:41 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:51:45 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+12-07-2026T11:51:45 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/a_Make Appointment")): Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:51:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/a_Make Appointment' is clicked on
+
+12-07-2026T11:51:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:47 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Login/input username'
+
+12-07-2026T11:51:47 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/input password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:48 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Login/input password'
+
+12-07-2026T11:51:48 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/button_Login")): Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/button_Login' is clicked on
+
+12-07-2026T11:51:49 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Login/h2_Make Appointment"), 0): Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+12-07-2026T11:51:49 - [MESSAGE][PASSED] - Object 'Object Repository/Login/h2_Make Appointment' is present
+
+12-07-2026T11:51:49 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/TC_Login/TC_LOGIN_001 - Login Positive' successfully
+
+12-07-2026T11:51:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_CURA Healthcare Service/i_CURA Healthcare_fa fa-bars")): Object: 'Object Repository/Page_CURA Healthcare Service/i_CURA Healthcare_fa fa-bars' is clicked on
+
+12-07-2026T11:51:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_CURA Healthcare Service/i_CURA Healthcare_fa fa-bars' is clicked on
+
+12-07-2026T11:51:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_CURA Healthcare Service/a_Logout")): Object: 'Object Repository/Page_CURA Healthcare Service/a_Logout' is clicked on
+
+12-07-2026T11:51:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_CURA Healthcare Service/a_Logout' is clicked on
+
+12-07-2026T11:51:50 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+12-07-2026T11:51:52 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+12-07-2026T11:51:53 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+12-07-2026T11:51:53 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[12-07-2026T11:50:04 - [TEST_SUITE][PASSED] - Semua: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

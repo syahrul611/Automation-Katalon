@@ -1,0 +1,5 @@
+{"testCaseName":"Test Cases/TC001_Login_Success/Login succes","testCaseId":"Test Cases/TC001_Login_Success/Login succes","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC002_Login_Failed/Login failed","testCaseId":"Test Cases/TC002_Login_Failed/Login failed","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC003_Book_Appointment/Appointment","testCaseId":"Test Cases/TC003_Book_Appointment/Appointment","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC004_View_History/History","testCaseId":"Test Cases/TC004_View_History/History","iterationVariableName":""}
+{"testCaseName":"Test Cases/TC005_Logout/Logout","testCaseId":"Test Cases/TC005_Logout/Logout","iterationVariableName":""}
